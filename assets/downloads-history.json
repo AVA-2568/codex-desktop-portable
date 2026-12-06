@@ -87,20 +87,20 @@
     },
     "v26.1120.50957": {
       "published_at": "2026-11-25T10:55:59Z",
-      "downloads": 276,
-      "last_seen": "2026-12-05",
+      "downloads": 285,
+      "last_seen": "2026-12-06",
       "retired": false
     },
     "v26.1123.92249": {
       "published_at": "2026-12-02T23:56:51Z",
       "downloads": 45,
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "retired": false
     },
     "v26.1123.101703": {
       "published_at": "2026-12-04T13:40:32Z",
-      "downloads": 24,
-      "last_seen": "2026-12-05",
+      "downloads": 38,
+      "last_seen": "2026-12-06",
       "retired": false
     }
   },
@@ -524,9 +524,19 @@
         "v26.1123.92249": 45,
         "v26.1123.101703": 24
       }
+    },
+    {
+      "date": "2026-12-06",
+      "total": 1662,
+      "delta": 23,
+      "by_tag": {
+        "v26.1120.50957": 285,
+        "v26.1123.92249": 45,
+        "v26.1123.101703": 38
+      }
     }
   ],
   "repo": "AVA-2568/codex-desktop-portable",
-  "updated_at": "2026-12-05T11:52:19Z",
+  "updated_at": "2026-12-06T11:48:47Z",
   "first_snapshot": "2026-10-24"
 }
